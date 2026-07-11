@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 import './styles.css';
 
-const GUMROAD_URL = 'https://gumroad.com/';
+const GUMROAD_URL = 'https://gnosisworks.gumroad.com/l/WealthPilot';
 
 function App() {
   return (

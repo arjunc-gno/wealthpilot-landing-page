@@ -8,4 +8,4 @@ Target domain:
 wealthpilot.g-nosis.com
 ```
 
-Checkout remains on Gumroad. Replace `GUMROAD_URL` in `src/main.jsx` with the final Gumroad product URL once available.
+Checkout remains on Gumroad at `https://gnosisworks.gumroad.com/l/WealthPilot`.
